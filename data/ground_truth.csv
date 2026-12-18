@@ -1,0 +1,501 @@
+customer_id,profilo_reale
+CUST_0001,At-Risk
+CUST_0002,Regular Users
+CUST_0003,At-Risk
+CUST_0004,Regular Users
+CUST_0005,Churned
+CUST_0006,At-Risk
+CUST_0007,Regular Users
+CUST_0008,Regular Users
+CUST_0009,Churned
+CUST_0010,Regular Users
+CUST_0011,Early Adopters
+CUST_0012,Early Adopters
+CUST_0013,Regular Users
+CUST_0014,Regular Users
+CUST_0015,At-Risk
+CUST_0016,Regular Users
+CUST_0017,Early Adopters
+CUST_0018,At-Risk
+CUST_0019,Early Adopters
+CUST_0020,At-Risk
+CUST_0021,At-Risk
+CUST_0022,Regular Users
+CUST_0023,Churned
+CUST_0024,Churned
+CUST_0025,Churned
+CUST_0026,Early Adopters
+CUST_0027,At-Risk
+CUST_0028,Early Adopters
+CUST_0029,Regular Users
+CUST_0030,Churned
+CUST_0031,At-Risk
+CUST_0032,At-Risk
+CUST_0033,At-Risk
+CUST_0034,Churned
+CUST_0035,Early Adopters
+CUST_0036,At-Risk
+CUST_0037,At-Risk
+CUST_0038,At-Risk
+CUST_0039,Early Adopters
+CUST_0040,Early Adopters
+CUST_0041,Regular Users
+CUST_0042,Churned
+CUST_0043,Churned
+CUST_0044,At-Risk
+CUST_0045,Early Adopters
+CUST_0046,Early Adopters
+CUST_0047,At-Risk
+CUST_0048,Churned
+CUST_0049,Churned
+CUST_0050,Early Adopters
+CUST_0051,Regular Users
+CUST_0052,At-Risk
+CUST_0053,Regular Users
+CUST_0054,Regular Users
+CUST_0055,Early Adopters
+CUST_0056,Regular Users
+CUST_0057,Early Adopters
+CUST_0058,At-Risk
+CUST_0059,Regular Users
+CUST_0060,Regular Users
+CUST_0061,Early Adopters
+CUST_0062,Early Adopters
+CUST_0063,Regular Users
+CUST_0064,Churned
+CUST_0065,At-Risk
+CUST_0066,Regular Users
+CUST_0067,Regular Users
+CUST_0068,Churned
+CUST_0069,Early Adopters
+CUST_0070,Regular Users
+CUST_0071,At-Risk
+CUST_0072,Early Adopters
+CUST_0073,Churned
+CUST_0074,Churned
+CUST_0075,Early Adopters
+CUST_0076,Early Adopters
+CUST_0077,Churned
+CUST_0078,At-Risk
+CUST_0079,Churned
+CUST_0080,Early Adopters
+CUST_0081,Churned
+CUST_0082,At-Risk
+CUST_0083,At-Risk
+CUST_0084,Early Adopters
+CUST_0085,At-Risk
+CUST_0086,Early Adopters
+CUST_0087,Churned
+CUST_0088,At-Risk
+CUST_0089,At-Risk
+CUST_0090,At-Risk
+CUST_0091,Early Adopters
+CUST_0092,Regular Users
+CUST_0093,Regular Users
+CUST_0094,Regular Users
+CUST_0095,Churned
+CUST_0096,At-Risk
+CUST_0097,Early Adopters
+CUST_0098,Regular Users
+CUST_0099,Regular Users
+CUST_0100,At-Risk
+CUST_0101,Early Adopters
+CUST_0102,Early Adopters
+CUST_0103,Churned
+CUST_0104,Regular Users
+CUST_0105,Early Adopters
+CUST_0106,At-Risk
+CUST_0107,Early Adopters
+CUST_0108,Regular Users
+CUST_0109,Churned
+CUST_0110,Regular Users
+CUST_0111,Churned
+CUST_0112,Regular Users
+CUST_0113,At-Risk
+CUST_0114,Regular Users
+CUST_0115,Early Adopters
+CUST_0116,At-Risk
+CUST_0117,Early Adopters
+CUST_0118,Early Adopters
+CUST_0119,Regular Users
+CUST_0120,Churned
+CUST_0121,Early Adopters
+CUST_0122,At-Risk
+CUST_0123,At-Risk
+CUST_0124,Churned
+CUST_0125,Regular Users
+CUST_0126,Early Adopters
+CUST_0127,Early Adopters
+CUST_0128,At-Risk
+CUST_0129,Regular Users
+CUST_0130,Early Adopters
+CUST_0131,Early Adopters
+CUST_0132,Regular Users
+CUST_0133,Regular Users
+CUST_0134,Regular Users
+CUST_0135,Regular Users
+CUST_0136,Regular Users
+CUST_0137,Churned
+CUST_0138,At-Risk
+CUST_0139,At-Risk
+CUST_0140,Churned
+CUST_0141,At-Risk
+CUST_0142,Early Adopters
+CUST_0143,Early Adopters
+CUST_0144,Early Adopters
+CUST_0145,Early Adopters
+CUST_0146,Churned
+CUST_0147,Regular Users
+CUST_0148,Churned
+CUST_0149,Early Adopters
+CUST_0150,At-Risk
+CUST_0151,Churned
+CUST_0152,Churned
+CUST_0153,Early Adopters
+CUST_0154,At-Risk
+CUST_0155,Early Adopters
+CUST_0156,Regular Users
+CUST_0157,Churned
+CUST_0158,At-Risk
+CUST_0159,Churned
+CUST_0160,Regular Users
+CUST_0161,Churned
+CUST_0162,Early Adopters
+CUST_0163,Churned
+CUST_0164,Churned
+CUST_0165,Early Adopters
+CUST_0166,Regular Users
+CUST_0167,Early Adopters
+CUST_0168,At-Risk
+CUST_0169,Regular Users
+CUST_0170,Regular Users
+CUST_0171,Regular Users
+CUST_0172,Early Adopters
+CUST_0173,Regular Users
+CUST_0174,At-Risk
+CUST_0175,Regular Users
+CUST_0176,Early Adopters
+CUST_0177,Early Adopters
+CUST_0178,Early Adopters
+CUST_0179,At-Risk
+CUST_0180,Early Adopters
+CUST_0181,Regular Users
+CUST_0182,At-Risk
+CUST_0183,Regular Users
+CUST_0184,Regular Users
+CUST_0185,Churned
+CUST_0186,Churned
+CUST_0187,Early Adopters
+CUST_0188,Regular Users
+CUST_0189,Regular Users
+CUST_0190,Regular Users
+CUST_0191,Regular Users
+CUST_0192,Regular Users
+CUST_0193,Churned
+CUST_0194,At-Risk
+CUST_0195,Early Adopters
+CUST_0196,Churned
+CUST_0197,Early Adopters
+CUST_0198,Regular Users
+CUST_0199,Churned
+CUST_0200,At-Risk
+CUST_0201,At-Risk
+CUST_0202,Churned
+CUST_0203,At-Risk
+CUST_0204,Churned
+CUST_0205,At-Risk
+CUST_0206,At-Risk
+CUST_0207,Regular Users
+CUST_0208,Early Adopters
+CUST_0209,Regular Users
+CUST_0210,Regular Users
+CUST_0211,Regular Users
+CUST_0212,At-Risk
+CUST_0213,Regular Users
+CUST_0214,Churned
+CUST_0215,At-Risk
+CUST_0216,Regular Users
+CUST_0217,Regular Users
+CUST_0218,Early Adopters
+CUST_0219,Regular Users
+CUST_0220,Early Adopters
+CUST_0221,Regular Users
+CUST_0222,At-Risk
+CUST_0223,Regular Users
+CUST_0224,Regular Users
+CUST_0225,At-Risk
+CUST_0226,Regular Users
+CUST_0227,At-Risk
+CUST_0228,Regular Users
+CUST_0229,Early Adopters
+CUST_0230,Regular Users
+CUST_0231,At-Risk
+CUST_0232,At-Risk
+CUST_0233,Regular Users
+CUST_0234,Early Adopters
+CUST_0235,Early Adopters
+CUST_0236,At-Risk
+CUST_0237,Churned
+CUST_0238,Churned
+CUST_0239,Regular Users
+CUST_0240,Regular Users
+CUST_0241,Churned
+CUST_0242,Regular Users
+CUST_0243,Regular Users
+CUST_0244,At-Risk
+CUST_0245,Regular Users
+CUST_0246,At-Risk
+CUST_0247,Churned
+CUST_0248,Churned
+CUST_0249,Regular Users
+CUST_0250,Regular Users
+CUST_0251,Regular Users
+CUST_0252,At-Risk
+CUST_0253,Early Adopters
+CUST_0254,Early Adopters
+CUST_0255,Regular Users
+CUST_0256,Regular Users
+CUST_0257,Churned
+CUST_0258,Regular Users
+CUST_0259,Early Adopters
+CUST_0260,Regular Users
+CUST_0261,Regular Users
+CUST_0262,Churned
+CUST_0263,Churned
+CUST_0264,Churned
+CUST_0265,Churned
+CUST_0266,At-Risk
+CUST_0267,Early Adopters
+CUST_0268,At-Risk
+CUST_0269,Regular Users
+CUST_0270,Early Adopters
+CUST_0271,Early Adopters
+CUST_0272,Early Adopters
+CUST_0273,Early Adopters
+CUST_0274,Regular Users
+CUST_0275,Churned
+CUST_0276,At-Risk
+CUST_0277,Churned
+CUST_0278,At-Risk
+CUST_0279,Churned
+CUST_0280,Churned
+CUST_0281,Churned
+CUST_0282,Churned
+CUST_0283,At-Risk
+CUST_0284,Early Adopters
+CUST_0285,Early Adopters
+CUST_0286,At-Risk
+CUST_0287,Regular Users
+CUST_0288,At-Risk
+CUST_0289,Early Adopters
+CUST_0290,Regular Users
+CUST_0291,Regular Users
+CUST_0292,At-Risk
+CUST_0293,At-Risk
+CUST_0294,Regular Users
+CUST_0295,At-Risk
+CUST_0296,At-Risk
+CUST_0297,Churned
+CUST_0298,Regular Users
+CUST_0299,At-Risk
+CUST_0300,At-Risk
+CUST_0301,Early Adopters
+CUST_0302,Early Adopters
+CUST_0303,Early Adopters
+CUST_0304,Churned
+CUST_0305,Regular Users
+CUST_0306,At-Risk
+CUST_0307,Churned
+CUST_0308,Regular Users
+CUST_0309,At-Risk
+CUST_0310,At-Risk
+CUST_0311,Regular Users
+CUST_0312,Early Adopters
+CUST_0313,Regular Users
+CUST_0314,Regular Users
+CUST_0315,At-Risk
+CUST_0316,At-Risk
+CUST_0317,Regular Users
+CUST_0318,At-Risk
+CUST_0319,Churned
+CUST_0320,Regular Users
+CUST_0321,At-Risk
+CUST_0322,Early Adopters
+CUST_0323,Churned
+CUST_0324,Churned
+CUST_0325,Regular Users
+CUST_0326,Early Adopters
+CUST_0327,At-Risk
+CUST_0328,At-Risk
+CUST_0329,Early Adopters
+CUST_0330,Regular Users
+CUST_0331,Regular Users
+CUST_0332,Regular Users
+CUST_0333,Churned
+CUST_0334,Regular Users
+CUST_0335,Regular Users
+CUST_0336,Churned
+CUST_0337,Regular Users
+CUST_0338,Churned
+CUST_0339,Churned
+CUST_0340,Early Adopters
+CUST_0341,Regular Users
+CUST_0342,Early Adopters
+CUST_0343,Regular Users
+CUST_0344,Early Adopters
+CUST_0345,Regular Users
+CUST_0346,Early Adopters
+CUST_0347,At-Risk
+CUST_0348,Early Adopters
+CUST_0349,Early Adopters
+CUST_0350,Early Adopters
+CUST_0351,Early Adopters
+CUST_0352,At-Risk
+CUST_0353,Early Adopters
+CUST_0354,Regular Users
+CUST_0355,Regular Users
+CUST_0356,At-Risk
+CUST_0357,Churned
+CUST_0358,Regular Users
+CUST_0359,Early Adopters
+CUST_0360,Early Adopters
+CUST_0361,Regular Users
+CUST_0362,Early Adopters
+CUST_0363,At-Risk
+CUST_0364,Churned
+CUST_0365,At-Risk
+CUST_0366,Early Adopters
+CUST_0367,Regular Users
+CUST_0368,Churned
+CUST_0369,Early Adopters
+CUST_0370,At-Risk
+CUST_0371,Regular Users
+CUST_0372,Early Adopters
+CUST_0373,At-Risk
+CUST_0374,At-Risk
+CUST_0375,Churned
+CUST_0376,At-Risk
+CUST_0377,Early Adopters
+CUST_0378,At-Risk
+CUST_0379,Early Adopters
+CUST_0380,Regular Users
+CUST_0381,At-Risk
+CUST_0382,Churned
+CUST_0383,At-Risk
+CUST_0384,At-Risk
+CUST_0385,Early Adopters
+CUST_0386,Regular Users
+CUST_0387,At-Risk
+CUST_0388,Regular Users
+CUST_0389,At-Risk
+CUST_0390,Regular Users
+CUST_0391,Churned
+CUST_0392,Regular Users
+CUST_0393,At-Risk
+CUST_0394,Churned
+CUST_0395,Early Adopters
+CUST_0396,At-Risk
+CUST_0397,At-Risk
+CUST_0398,At-Risk
+CUST_0399,Churned
+CUST_0400,Regular Users
+CUST_0401,Regular Users
+CUST_0402,Regular Users
+CUST_0403,Regular Users
+CUST_0404,At-Risk
+CUST_0405,Early Adopters
+CUST_0406,At-Risk
+CUST_0407,Regular Users
+CUST_0408,Early Adopters
+CUST_0409,Early Adopters
+CUST_0410,Regular Users
+CUST_0411,Churned
+CUST_0412,Early Adopters
+CUST_0413,Churned
+CUST_0414,Regular Users
+CUST_0415,Churned
+CUST_0416,Early Adopters
+CUST_0417,Churned
+CUST_0418,At-Risk
+CUST_0419,Early Adopters
+CUST_0420,At-Risk
+CUST_0421,Churned
+CUST_0422,Churned
+CUST_0423,Regular Users
+CUST_0424,Early Adopters
+CUST_0425,Churned
+CUST_0426,Early Adopters
+CUST_0427,Regular Users
+CUST_0428,Regular Users
+CUST_0429,At-Risk
+CUST_0430,Early Adopters
+CUST_0431,Early Adopters
+CUST_0432,At-Risk
+CUST_0433,Early Adopters
+CUST_0434,At-Risk
+CUST_0435,At-Risk
+CUST_0436,At-Risk
+CUST_0437,At-Risk
+CUST_0438,Churned
+CUST_0439,Early Adopters
+CUST_0440,Regular Users
+CUST_0441,Regular Users
+CUST_0442,At-Risk
+CUST_0443,Churned
+CUST_0444,Early Adopters
+CUST_0445,Early Adopters
+CUST_0446,Regular Users
+CUST_0447,Early Adopters
+CUST_0448,Regular Users
+CUST_0449,Early Adopters
+CUST_0450,Churned
+CUST_0451,Churned
+CUST_0452,Regular Users
+CUST_0453,Regular Users
+CUST_0454,Churned
+CUST_0455,Early Adopters
+CUST_0456,At-Risk
+CUST_0457,Churned
+CUST_0458,Early Adopters
+CUST_0459,Early Adopters
+CUST_0460,Regular Users
+CUST_0461,Regular Users
+CUST_0462,Regular Users
+CUST_0463,Early Adopters
+CUST_0464,Churned
+CUST_0465,Early Adopters
+CUST_0466,Early Adopters
+CUST_0467,Regular Users
+CUST_0468,Regular Users
+CUST_0469,Regular Users
+CUST_0470,Early Adopters
+CUST_0471,Regular Users
+CUST_0472,At-Risk
+CUST_0473,Churned
+CUST_0474,Regular Users
+CUST_0475,At-Risk
+CUST_0476,Churned
+CUST_0477,Early Adopters
+CUST_0478,Early Adopters
+CUST_0479,Early Adopters
+CUST_0480,Regular Users
+CUST_0481,At-Risk
+CUST_0482,At-Risk
+CUST_0483,At-Risk
+CUST_0484,Churned
+CUST_0485,At-Risk
+CUST_0486,Churned
+CUST_0487,Churned
+CUST_0488,At-Risk
+CUST_0489,At-Risk
+CUST_0490,Regular Users
+CUST_0491,Early Adopters
+CUST_0492,Churned
+CUST_0493,At-Risk
+CUST_0494,Churned
+CUST_0495,Regular Users
+CUST_0496,Regular Users
+CUST_0497,Churned
+CUST_0498,Regular Users
+CUST_0499,Regular Users
+CUST_0500,At-Risk
